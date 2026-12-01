@@ -1,5 +1,8 @@
 # ДЗ 1 Base: прогноз цены автомобиля
 
+**Репозиторий с решением:** https://github.com/w1nsterkyoko/ml-ai26-hw1-base  
+**Опубликованное приложение:** https://ml-ai26-hw1-base.streamlit.app/
+
 Источник задания: [ML_AI26, homeworks/base](https://github.com/Murcha1990/ML_AI26/tree/main/homeworks/base). Данные взяты из [репозитория курса MLDS_ML_2022](https://github.com/Murcha1990/MLDS_ML_2022/tree/main/Hometasks/HT1). Решение содержит выполненный ноутбук с сохранёнными результатами, данные, модель и Streamlit-приложение.
 
 ## Что сделано
