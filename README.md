@@ -3,6 +3,7 @@
 Решение [задания курса ML_AI26](https://github.com/Murcha1990/ML_AI26/blob/main/homeworks/base/HW1_Regression_with_inference_base.ipynb).
 
 - [Ноутбук с выполненными ячейками](HW1_Regression_with_inference_base_completed.ipynb)
+- [Выводы и оценка приложения](CONCLUSIONS.md)
 - [Приложение Streamlit](https://ml-ai26-hw1-base.streamlit.app/)
 - [Репозиторий с решением](https://github.com/w1nsterkyoko/ml-ai26-hw1-base)
 
